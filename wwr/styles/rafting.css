@@ -76,6 +76,23 @@ body {
     transition: color 0.3s ease;
 }
 
+.home-grid .grid-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    text-align: center;
+}
+
+.home-grid img {
+    width: 100%;
+    max-width: 450px;
+    border-radius: 8px;
+    display: block;
+    margin: 0 auto;
+
+}
+
 /* Contact Section */
 .company-info {
     text-align: center;
@@ -206,6 +223,9 @@ form button:hover {
 
 /* Trip Gallery Section */
 .trip-gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
     padding: 2rem;
 }
 
@@ -221,7 +241,7 @@ form button:hover {
     display: flex;
     /* side by side layout */
     align-items: flex-start;
-    gap: 2rem;
+    gap: 1rem;
     margin-bottom: 2rem;
 }
 
@@ -379,13 +399,13 @@ footer p {
     /* Hero section */
     .hero {
         height: auto;
-        /* let image scale naturally */
+
     }
 
     .hero-text {
         font-size: 2rem;
         left: 10%;
-        /* move text closer to left edge */
+
     }
 
     /* Navigation */
@@ -401,8 +421,7 @@ footer p {
 
     /* Form */
     form {
-        grid-template-columns: 1fr;
-        /* single column */
+        grid-template-columns: 1fr
     }
 
     form label {
@@ -420,7 +439,7 @@ footer p {
     /* Trips */
     .trip {
         flex-direction: column;
-        /* stack image above text */
+
     }
 
     .trip-left {
